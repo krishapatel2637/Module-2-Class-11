@@ -1,0 +1,25 @@
+hr {
+    width: 100%;
+    height: 10px;
+    background-color: rgb(226, 43, 220);
+}
+p{
+    background-color:rgb(167, 247, 220);
+}
+#Para1{
+    width: 250px;
+    padding: 0px;
+    border: 0px;
+    margin: 0px;
+}
+#hr1{
+    margin-bottom: 0px;
+}
+#hr2{
+    margin-top: 0px;
+}
+#Para2{
+    padding-top: 4px;
+    padding-bottom: 4px;
+    border: 2px dashed blueviolet;
+}
